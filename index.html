@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fffaf3">
+  <meta name="description" content="Shop affordable computers, laptops, computer parts and accessories at TrustVendor.">
+  <title>TrustVendor | Affordable Gadgets</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="TrustVendor home">
+        <span class="brand-mark" aria-hidden="true">🖥️</span>
+        <span class="brand-name">Trust<span>Vendor</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation menu">
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#products">Products</a>
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-cta" href="#products">Shop gadgets <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="search-section" aria-label="Search the website">
+      <div class="container">
+        <label class="sr-only" for="siteSearch">Search products and services</label>
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">🔎</span>
+          <input id="siteSearch" type="search" autocomplete="off" placeholder="Search laptops, modems, hard disks, printers…">
+          <button id="clearSearch" class="clear-search" type="button" aria-label="Clear search" hidden>×</button>
+        </div>
+        <p class="search-status" id="searchStatus" aria-live="polite">
+          Search products, specifications and services. Try “wireless”, “RAM”, “Windows 11” or “printer”.
+        </p>
+      </div>
+    </section>
+
+    <section class="hero-section" aria-labelledby="heroTitle">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> SMART TECH. FAIR PRICES.</span>
+          <h1 id="heroTitle">Find your next <span>trusted gadget.</span></h1>
+          <p class="hero-description">
+            Shop computers, laptops and everyday tech accessories without the guesswork.
+            Browse our products and contact us to confirm availability before ordering.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#products">Explore products <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="#services">View our services</a>
+          </div>
+          <div class="trust-points" aria-label="Why shop with TrustVendor">
+            <span><span aria-hidden="true">✓</span> Affordable options</span>
+            <span><span aria-hidden="true">▣</span> Gadgets & accessories</span>
+            <span><span aria-hidden="true">💬</span> Direct enquiries</span>
+          </div>
+        </div>
+
+        <aside class="offer-card" aria-labelledby="offerTitle">
+          <div class="offer-topline">
+            <span class="offer-label">SPECIAL OFFER</span>
+            <span class="offer-sparkle" aria-hidden="true">✦</span>
+          </div>
+          <p class="offer-intro">A little extra value for your next upgrade</p>
+          <div class="offer-discount" aria-label="20 percent off">
+            <span class="offer-minus">−</span><span>20</span><span class="offer-percent">%</span>
+          </div>
+          <h2 id="offerTitle">Save on your tech</h2>
+          <p class="offer-description">Enjoy 20% off the listed items. Ask us to confirm availability and your final price when ordering.</p>
+          <a class="offer-link" href="#products">Browse the offers <span aria-hidden="true">↗</span></a>
+          <span class="offer-decoration" aria-hidden="true">🛍️</span>
+        </aside>
+      </div>
+    </section>
+
+    <section class="products-section section-pad" id="products" aria-labelledby="productsTitle">
+      <div class="container">
+        <div class="section-heading products-heading">
+          <div>
+            <span class="section-kicker">THE STORE</span>
+            <h2 id="productsTitle">Find the right tech for you.</h2>
+            <p>Swipe or use the arrows to browse each row of products.</p>
+          </div>
+          <div class="category-filters" role="group" aria-label="Filter product categories">
+            <button class="filter-button is-active" type="button" data-category-filter="all" aria-pressed="true">All items</button>
+            <button class="filter-button" type="button" data-category-filter="desktops" aria-pressed="false">Desktops</button>
+            <button class="filter-button" type="button" data-category-filter="laptops" aria-pressed="false">Laptops</button>
+            <button class="filter-button" type="button" data-category-filter="accessories" aria-pressed="false">Accessories</button>
+          </div>
+        </div>
+
+        <section class="product-shelf" data-shelf="desktops" aria-labelledby="desktopHeading">
+          <div class="shelf-heading">
+            <div>
+              <h3 id="desktopHeading"><span aria-hidden="true">🖥️</span> Desktop computers</h3>
+              <p>Everyday computing, work and study</p>
+            </div>
+            <div class="shelf-controls" aria-label="Scroll desktop products">
+              <button class="scroll-button" type="button" data-scroll-target="desktopTrack" data-scroll-direction="-1" aria-label="Scroll desktop products left">←</button>
+              <button class="scroll-button" type="button" data-scroll-target="desktopTrack" data-scroll-direction="1" aria-label="Scroll desktop products right">→</button>
+            </div>
+          </div>
+          <div class="product-track" id="desktopTrack" tabindex="0" aria-label="Desktop products, scroll horizontally">
+            <article class="product-card" data-category="desktops" data-price="75" data-search="lenovo ps5 desktop computer pc windows affordable system">
+              <div class="product-visual visual-orange"><span class="product-emoji" aria-hidden="true">🖥️</span><span class="product-tag">Everyday pick</span><button class="wishlist-button" type="button" aria-label="Add Lenovo PS5 to wishlist" aria-pressed="false">♡</button></div>
+              <div class="product-info"><p class="product-type">DESKTOP COMPUTER</p><h4>Lenovo PS5</h4><p class="product-description">Desktop system with an updated Windows setup.</p><div class="price-row"><div class="price-block"><strong class="sale-price" data-sale-price>$60.00</strong><del class="original-price" data-original-price>$75.00</del></div><span class="discount-pill">−20%</span></div><button class="order-button" type="button" data-order-button>Order via WhatsApp <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="product-card" data-category="desktops" data-price="75" data-search="panasonic product desktop computer pc 2.5ghz 2.5 ghz 8gb 8 gb ram processor">
+              <div class="product-visual visual-blue"><span class="product-emoji" aria-hidden="true">🖥️</span><span class="product-tag">8 GB RAM</span><button class="wishlist-button" type="button" aria-label="Add Panasonic Product to wishlist" aria-pressed="false">♡</button></div>
+              <div class="product-info"><p class="product-type">DESKTOP COMPUTER</p><h4>Panasonic Product</h4><p class="product-description">Listed with 2.5 GHz speed and 8 GB RAM built in.</p><div class="price-row"><div class="price-block"><strong class="sale-price" data-sale-price>$60.00</strong><del class="original-price" data-original-price>$75.00</del></div><span class="discount-pill">−20%</span></div><button class="order-button" type="button" data-order-button>Order via WhatsApp <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="product-card" data-category="desktops" data-price="75" data-search="hp desktop computer pc windows 11 pro windows eleven professional">
+              <div class="product-visual visual-lilac"><span class="product-emoji" aria-hidden="true">🖥️</span><span class="product-tag">Windows 11 Pro</span><button class="wishlist-button" type="button" aria-label="Add HP Desktop to wishlist" aria-pressed="false">♡</button></div>
+              <div class="product-info"><p class="product-type">DESKTOP COMPUTER</p><h4>HP Desktop</h4><p class="product-description">Windows 11 Pro desktop system.</p><div class="price-row"><div class="price-block"><strong class="sale-price" data-sale-price>$60.00</strong><del class="original-price" data-original-price>$75.00</del></div><span class="discount-pill">−20%</span></div><button class="order-button" type="button" data-order-button>Order via WhatsApp <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="product-card" data-category="desktops" data-price="75" data-search="dell latitude 2708 generation gen 10 desktop computer pc">
+              <div class="product-visual visual-green"><span class="product-emoji" aria-hidden="true">🖥️</span><span class="product-tag">Gen 10</span><button class="wishlist-button" type="button" aria-label="Add Dell Latitude 2708 to wishlist" aria-pressed="false">♡</button></div>
+              <div class="product-info"><p class="product-type">DESKTOP COMPUTER</p><h4>Dell Latitude 2708</h4><p class="product-description">Generation 10 system, positioned as a quality, affordable option.</p><div class="price-row"><div class="price-block"><strong class="sale-price" data-sale-price>$60.00</strong><del class="original-price" data-original-price>$75.00</del></div><span class="discount-pill">−20%</span></div><button class="order-button" type="button" data-order-button>Order via WhatsApp <span aria-hidden="true">↗</span></button></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="product-shelf" data-shelf="laptops" aria-labelledby="laptopHeading">
+          <div class="shelf-heading">
+            <div>
+              <h3 id="laptopHeading"><span aria-hidden="true">💻</span> Laptops</h3>
+              <p>Portable devices for work, school and everyday use</p>
+            </div>
+            <div class="shelf-controls" aria-label="Scroll laptop products">
+              <button class="scroll-button" type="button" data-scroll-target="laptopTrack" data-scroll-direction="-1" aria-label="Scroll laptop products left">←</button>
+              <button class="scroll-button" type="button" data-scroll-target="laptopTrack" data-scroll-direction="1" aria-label="Scroll laptop products right">→</button>
+            </div>
+          </div>
+          <div class="product-track" id="laptopTrack" tabindex="0" aria-label="Laptop products, scroll horizontally">
+            <article class="product-card" data-category="laptops" data-price="175" data-search="lenovo ps5 laptop notebook portable computer windows">
+              <div class="product-visual visual-blue"><span class="product-emoji" aria-hidden="true">💻</span><span class="product-tag">Portable</span><button class="wishlist-button" type="button" aria-label="Add Lenovo PS5 to wishlist" aria-pressed="false">♡</button></div>
+              <div class="product-info"><p class="product-type">LAPTOP</p><h4>Lenovo PS5</h4><p class="product-description">Portable computer with an updated Windows setup.</p><div class="price-row"><div class="price-block"><strong class="sale-price" data-sale-price>$140.00</strong><del class="original-price" data-original-price>$175.00</del></div><span class="discount-pill">−20%</span></div><button class="order-button" type="button" data-order-button>Order via WhatsApp <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="product-card" data-category="laptops" data-price="150" data-search="panasonic product laptop notebook portable 2.5ghz 2.5 ghz 8gb 8 gb ram">
+              <div class="product-visual visual-orange"><span class="product-emoji" aria-hidden="true">💻</span><span class="product-tag">8 GB RAM</span><button class="wishlist-button" type="button" aria-label="Add Panasonic Product laptop to wishlist" aria-pressed="false">♡</button></div>
+              <div class="product-info"><p class="product-type">LAPTOP</p><h4>Panasonic Product</h4><p class="product-description">Listed with 2.5 GHz speed and 8 GB RAM built in.</p><div class="price-row"><div class="price-block"><strong class="sale-price" data-sale-price>$120.00</strong><del class="original-price" data-original-price>$150.00</del></div><span class="discount-pill">−20%</span></div><button class="order-button" type="button" data-order-button>Order via WhatsApp <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="product-card" data-category="laptops" data-price="225" data-search="hp laptop computer windows 11 pro windows eleven professional notebook">
+              <div class="product-visual visual-lilac"><span class="product-emoji" aria-hidden="true">💻</span><span class="product-tag">Windows 11</span><button class="wishlist-button" type="button" aria-label="Add HP computer to wishlist" aria-pressed="false">♡</button></div>
+              <div class="product-info"><p class="product-type">LAPTOP / COMPUTER</p><h4>HP Computer</h4><p class="product-description">HP system listed with Windows 11 Pro.</p><div class="price-row"><div class="price-block"><strong class="sale-price" data-sale-price>$180.00</strong><del class="original-price" data-original-price>$225.00</del></div><span class="discount-pill">−20%</span></div><button class="order-button" type="button" data-order-button>Order via WhatsApp <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="product-card" data-category="laptops" data-price="176" data-search="dell latitude 2708 laptop notebook generation gen 10 portable computer">
+              <div class="product-visual visual-green"><span class="product-emoji" aria-hidden="true">💻</span><span class="product-tag">Gen 10</span><button class="wishlist-button" type="button" aria-label="Add Dell Latitude 2708 laptop to wishlist" aria-pressed="false">♡</button></div>
+              <div class="product-info"><p class="product-type">LAPTOP</p><h4>Dell Latitude 2708</h4><p class="product-description">Generation 10 device, quality and affordable.</p><div class="price-row"><div class="price-block"><strong class="sale-price" data-sale-price>$140.80</strong><del class="original-price" data-original-price>$176.00</del></div><span class="discount-pill">−20%</span></div><button class="order-button" type="button" data-order-button>Order via WhatsApp <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="product-card" data-category="laptops" data-price="75" data-search="dell gh-494 gh 494 laptop notebook brand new updated windows portable">
+              <div class="product-visual visual-orange"><span class="product-emoji" aria-hidden="true">💻</span><span class="product-tag">Brand new</span><button class="wishlist-button" type="button" aria-label="Add Dell GH-494 to wishlist" aria-pressed="false">♡</button></div>
+              <div class="product-info"><p class="product-type">LAPTOP</p><h4>Dell GH-494</h4><p class="product-description">Listed as brand new, with an updated Windows setup.</p><div class="price-row"><div class="price-block"><strong class="sale-price" data-sale-price>$60.00</strong><del class="original-price" data-original-price>$75.00</del></div><span class="discount-pill">−20%</span></div><button class="order-button" type="button" data-order-button>Order via WhatsApp <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="product-card" data-category="laptops" data-price="75" data-search="panasonic product laptop notebook 16gb 16 gb ram memory portable">
+              <div class="product-visual visual-blue"><span class="product-emoji" aria-hidden="true">💻</span><span class="product-tag">16 GB RAM</span><button class="wishlist-button" type="button" aria-label="Add Panasonic 16 GB laptop to wishlist" aria-pressed="false">♡</button></div>
+              <div class="product-info"><p class="product-type">LAPTOP</p><h4>Panasonic Product</h4><p class="product-description">Listed with 16 GB RAM built in.</p><div class="price-row"><div class="price-block"><strong class="sale-price" data-sale-price>$60.00</strong><del class="original-price" data-original-price>$75.00</del></div><span class="discount-pill">−20%</span></div><button class="order-button" type="button" data-order-button>Order via WhatsApp <span aria-hidden="true">↗</span></button></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="product-shelf" data-shelf="accessories" aria-labelledby="accessoriesHeading">
+          <div class="shelf-heading">
+            <div>
+              <h3 id="accessoriesHeading"><span aria-hidden="true">🧰</span> Parts & accessories</h3>
+              <p>Useful add-ons, memory and printing equipment</p>
+            </div>
+            <div class="shelf-controls" aria-label="Scroll accessory products">
+              <button class="scroll-button" type="button" data-scroll-target="accessoryTrack" data-scroll-direction="-1" aria-label="Scroll accessories left">←</button>
+              <button class="scroll-button" type="button" data-scroll-target="accessoryTrack" data-scroll-direction="1" aria-label="Scroll accessories right">→</button>
+            </div>
+          </div>
+          <div class="product-track" id="accessoryTrack" tabindex="0" aria-label="Parts and accessories, scroll horizontally">
+            <article class="product-card" data-category="accessories" data-price="18" data-search="floppy disk storage media diskette computer accessory">
+              <div class="product-visual visual-lilac"><span class="product-emoji" aria-hidden="true">💾</span><span class="product-tag">Storage</span><button class="wishlist-button" type="button" aria-label="Add Floppy Disk to wishlist" aria-pressed="false">♡</button></div>
+              <div class="product-info"><p class="product-type">STORAGE ACCESSORY</p><h4>Floppy Disk</h4><p class="product-description">Storage media for compatible devices.</p><div class="price-row"><div class="price-block"><strong class="sale-price" data-sale-price>$14.40</strong><del class="original-price" data-original-price>$18.00</del></div><span class="discount-pill">−20%</span></div><button class="order-button" type="button" data-order-button>Order via WhatsApp <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="product-card" data-category="accessories" data-price="40" data-search="ram 16gb 16 gb memory module computer upgrade hardware">
+              <div class="product-visual visual-green"><span class="product-emoji" aria-hidden="true">🧩</span><span class="product-tag">16 GB</span><button class="wishlist-button" type="button" aria-label="Add RAM to wishlist" aria-pressed="false">♡</button></div>
+              <div class="product-info"><p class="product-type">MEMORY</p><h4>16 GB RAM</h4><p class="product-description">Memory module for compatible computer upgrades.</p><div class="price-row"><div class="price-block"><strong class="sale-price" data-sale-price>$32.00</strong><del class="original-price" data-original-price>$40.00</del></div><span class="discount-pill">−20%</span></div><button class="order-button" type="button" data-order-button>Order via WhatsApp <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="product-card" data-category="accessories" data-price="25" data-search="modem wireless wifi wi-fi bluetooth internet connection network router accessory">
+              <div class="product-visual visual-blue"><span class="product-emoji" aria-hidden="true">📡</span><span class="product-tag">Wireless</span><button class="wishlist-button" type="button" aria-label="Add Modem to wishlist" aria-pressed="false">♡</button></div>
+              <div class="product-info"><p class="product-type">CONNECTIVITY</p><h4>Wireless Modem</h4><p class="product-description">Wireless internet connectivity device; confirm features before purchase.</p><div class="price-row"><div class="price-block"><strong class="sale-price" data-sale-price>$20.00</strong><del class="original-price" data-original-price>$25.00</del></div><span class="discount-pill">−20%</span></div><button class="order-button" type="button" data-order-button>Order via WhatsApp <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="product-card" data-category="accessories" data-price="16" data-search="flash drive usb pen drive file transfer data storage portable accessory">
+              <div class="product-visual visual-orange"><span class="product-emoji" aria-hidden="true">🔌</span><span class="product-tag">File transfer</span><button class="wishlist-button" type="button" aria-label="Add Flash Drive to wishlist" aria-pressed="false">♡</button></div>
+              <div class="product-info"><p class="product-type">STORAGE ACCESSORY</p><h4>USB Flash Drive</h4><p class="product-description">Handy portable storage for transferring files.</p><div class="price-row"><div class="price-block"><strong class="sale-price" data-sale-price>$12.80</strong><del class="original-price" data-original-price>$16.00</del></div><span class="discount-pill">−20%</span></div><button class="order-button" type="button" data-order-button>Order via WhatsApp <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="product-card" data-category="accessories" data-price="45" data-search="printer color coloured colored printing documents office accessory">
+              <div class="product-visual visual-lilac"><span class="product-emoji" aria-hidden="true">🖨️</span><span class="product-tag">Colour printing</span><button class="wishlist-button" type="button" aria-label="Add Printer to wishlist" aria-pressed="false">♡</button></div>
+              <div class="product-info"><p class="product-type">PRINTER</p><h4>Colour Printer</h4><p class="product-description">Listed as a brand-new printer for colour printing.</p><div class="price-row"><div class="price-block"><strong class="sale-price" data-sale-price>$36.00</strong><del class="original-price" data-original-price>$45.00</del></div><span class="discount-pill">−20%</span></div><button class="order-button" type="button" data-order-button>Order via WhatsApp <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="product-card" data-category="accessories" data-price="50" data-search="laserjet laser jet printer paper documents printing office accessory">
+              <div class="product-visual visual-green"><span class="product-emoji" aria-hidden="true">🖨️</span><span class="product-tag">LaserJet</span><button class="wishlist-button" type="button" aria-label="Add LaserJet Printer to wishlist" aria-pressed="false">♡</button></div>
+              <div class="product-info"><p class="product-type">PRINTER</p><h4>LaserJet Printer</h4><p class="product-description">Printing solution for different document needs; confirm supported sizes.</p><div class="price-row"><div class="price-block"><strong class="sale-price" data-sale-price>$40.00</strong><del class="original-price" data-original-price>$50.00</del></div><span class="discount-pill">−20%</span></div><button class="order-button" type="button" data-order-button>Order via WhatsApp <span aria-hidden="true">↗</span></button></div>
+            </article>
+          </div>
+        </section>
+
+        <p class="no-products" id="noProducts" hidden>No products match that search. Try a product name, feature or category such as “laptop”, “RAM” or “wireless”.</p>
+      </div>
+    </section>
+
+    <section class="services-section section-pad" id="services" aria-labelledby="servicesTitle">
+      <div class="container services-layout">
+        <div class="services-copy">
+          <span class="section-kicker">MORE THAN A SHOP</span>
+          <h2 id="servicesTitle">Tech essentials, all in one place.</h2>
+          <p>We offer computer gadgets, components and accessories, with bulk enquiries and special offers for returning customers. Contact us to check stock, compatibility and current prices.</p>
+          <div class="service-note"><span aria-hidden="true">💡</span><p><strong>Need help choosing?</strong><br>Tell us what device you use and what you need it to do.</p></div>
+        </div>
+        <div class="service-list-wrap">
+          <h3>Services & product categories</h3>
+          <div class="service-list" id="serviceList">
+            <a class="service-chip" data-service-search="laptop notebook portable computer" href="#products"><span aria-hidden="true">💻</span> Laptops</a>
+            <a class="service-chip" data-service-search="desktop computer pc" href="#products"><span aria-hidden="true">🖥️</span> Desktops</a>
+            <a class="service-chip" data-service-search="laptop screen display monitor replacement" href="#contact"><span aria-hidden="true">▣</span> Laptop screens</a>
+            <a class="service-chip" data-service-search="adapter charger power supply" href="#contact"><span aria-hidden="true">🔌</span> Adapters & chargers</a>
+            <a class="service-chip" data-service-search="cord cable connection" href="#contact"><span aria-hidden="true">〰️</span> Cords & cables</a>
+            <a class="service-chip" data-service-search="wireless connection transfer wifi bluetooth network" href="#products"><span aria-hidden="true">📶</span> Wireless connectivity</a>
+            <a class="service-chip" data-service-search="router modem internet network" href="#products"><span aria-hidden="true">📡</span> Routers & modems</a>
+            <a class="service-chip" data-service-search="ram memory computer part upgrade" href="#products"><span aria-hidden="true">🧩</span> Computer parts</a>
+          </div>
+          <div class="customer-notice">
+            <span class="notice-icon" aria-hidden="true">🎁</span>
+            <div><strong>Customer special offers</strong><p>Ask us on WhatsApp about current deals and bulk-order offers.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact" aria-labelledby="contactTitle">
+      <div class="container contact-layout">
+        <div class="contact-intro">
+          <span class="section-kicker">LET'S TALK TECH</span>
+          <h2 id="contactTitle">How can we help you?</h2>
+          <p>Ask about a product, check availability or send us your gadget requirements. We will prepare your message in WhatsApp so you can review and send it.</p>
+          <div class="contact-methods">
+            <a class="contact-method" href="mailto:bellosamueladeiza.333@gmail.com"><span class="method-icon" aria-hidden="true">✉️</span><span><small>Email us</small><strong>bellosamueladeiza.333@gmail.com</strong></span></a>
+            <a class="contact-method" href="tel:+2349137349200"><span class="method-icon" aria-hidden="true">📞</span><span><small>Call us</small><strong>+234 913 734 9200</strong></span></a>
+            <a class="contact-method" href="https://wa.me/2349137349200" target="_blank" rel="noopener noreferrer"><span class="method-icon" aria-hidden="true">💬</span><span><small>WhatsApp</small><strong>Chat with TrustVendor</strong></span></a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-heading"><h3>Send us a message</h3><p>Fields marked with * are required.</p></div>
+          <div class="form-row">
+            <div class="form-field"><label for="customerName">Your name <span>*</span></label><input id="customerName" name="name" type="text" placeholder="Enter your name" autocomplete="name" required maxlength="80"></div>
+            <div class="form-field"><label for="customerEmail">Email address <span>*</span></label><input id="customerEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email" required maxlength="120"></div>
+          </div>
+          <div class="form-field"><label for="customerSubject">What is your enquiry about?</label><select id="customerSubject" name="subject"><option value="Product enquiry">Product enquiry</option><option value="Check availability">Check product availability</option><option value="Bulk order">Bulk order</option><option value="Technical question">Technical question</option><option value="Other enquiry">Other enquiry</option></select></div>
+          <div class="form-field"><label for="customerMessage">Your message <span>*</span></label><textarea id="customerMessage" name="message" rows="5" placeholder="Tell us the product or service you need…" required maxlength="1500"></textarea></div>
+          <button class="button button-primary form-submit" type="submit">Prepare WhatsApp message <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="formStatus" aria-live="polite">Your message will open in WhatsApp for you to review and send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">🖥️</span><span class="brand-name">Trust<span>Vendor</span></span></a>
+      <p>Built with <strong>integrity</strong> for everyday tech buyers.</p>
+      <p class="copyright">© <span id="currentYear">2026</span> TrustVendor. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
