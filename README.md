@@ -1,5 +1,9 @@
 # TrustVendor
 Online Shopping System
+<p align="center">
+  <img src="./screenshot/image.png" alt="E-Queue Portal Preview" width="320" />
+</p>
+
 
 ## Website Overview
 Trust Vendor is a modern web-based platform designed to connect customers with reliable vendors and service providers through a simple, accessible, and user-friendly digital marketplace.
@@ -45,6 +49,7 @@ To build a reliable digital ecosystem where customers can discover vendors with 
 
 ## Developer
 SammyDevX
+# [Visit My Personal Portfolio For More Projects](https://Sammy.freedev.app)
 
 Building practical digital solutions through web development, programming, and technology.
 
